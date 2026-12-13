@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta name="google-site-verification" content="NKUqhWM1dgU-SB4WXXqvLcq3FCZFavz_HEg9EKiEPzw" />
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Attingal–Pallickal Bus Timings</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
